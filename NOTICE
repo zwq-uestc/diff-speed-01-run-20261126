@@ -1,0 +1,3 @@
+solve.js reproduces the output of makefun-diff 1.0.0 (MIT, make.fun), whose edit script and patch format derive
+from jsdiff 9.0.0 (BSD-3-Clause, Copyright (c) 2009-2015, Kevin Decker <kpdecker@gmail.com>). It is an
+independent implementation of the same rule, written for speed; no jsdiff or makefun-diff code is copied into it.
